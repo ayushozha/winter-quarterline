@@ -1,0 +1,17 @@
+{
+  "name": "winter-quarterline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare Scottish A&E attendance with the share of visits lasting over four hours, month by month from 2019 to 2026.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/quarterline/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/quarterline/model.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py quarterline"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
